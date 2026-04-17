@@ -1,5 +1,5 @@
-venv/
 __pycache__/
 *.pyc
+venv/
+.env
 *.csv
-.DS_Store
